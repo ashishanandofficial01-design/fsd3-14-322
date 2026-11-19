@@ -52,3 +52,8 @@ rfce-simple function
 # App.jsx should be minimum code
 
 # Bydefault in html button is submit button
+
+
+
+## add tailwind to existing next project
+1. open terminal 
