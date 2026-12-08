@@ -1,9 +1,14 @@
-import React from 'react'
 
+// Create Book component
 const Book = () => {
-  return (
-    <div>Book</div>
-  )
-}
 
-export default Book
+  // Return JSX
+  return (
+    <>
+      <div>Book</div>
+    </>
+  );
+};
+
+// Export Book component
+export default Book;

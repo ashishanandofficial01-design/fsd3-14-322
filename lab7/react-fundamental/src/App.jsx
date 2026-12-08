@@ -1,48 +1,91 @@
 
-// A component must return a single parent element.
-// <> </> is a React Fragment used to group multiple elements.
-// Component names must start with a capital letter.
-// All JSX tags must be properly closed.
-// A JavaScript function returning JSX can be a React component.
+// ==========================================
+// REACT FUNDAMENTALS
+// ==========================================
 
-// Import useState Hook from React
-import { useState } from "react";
+// 1. A component must return a single parent element.
+// 2. <> </> is a React Fragment.
+// 3. Component names must start with a capital letter.
+// 4. All JSX tags must be properly closed.
+// 5. A JavaScript function returning JSX can be a component.
 
-// STEP 1: Create App component
+
+// ==========================================
+// STEP 1: IMPORT COMPONENTS
+// ==========================================
+
+// Import MyButton component
+import MyButton from "./components/MyButton";
+
+// Import BookList component
+import BookList from "./components/BookList";
+
+// Import Book component (not directly used here)
+// import Book from "./components/Book";
+
+// Import useState (not currently used in App)
+// import { useState } from "react";
+
+
+// ==========================================
+// STEP 2: CREATE APP COMPONENT
+// ==========================================
+
 export default function App() {
 
-  // STEP 2: Initialize state
-  // counter = current state value
-  // setCounter = function used to update counter
-  // useState(10) = initial value of counter is 10
+  // ========================================
+  // STEP 3: RETURN JSX
+  // ========================================
 
-  const [counter, setCounter] = useState(10);
-
-  // STEP 3: Create event handler function
-  // This function executes whenever the button is clicked.
-
-  function handleClick() {
-
-    // Update counter by increasing its previous value by 1.
-    // Functional update ensures we use the latest previous state.
-    setCounter((prevCounter) => prevCounter + 1);
-
-  }
-
-  // STEP 4: Return JSX (UI)
   return (
     <>
-      {/* Display heading */}
+
+      {/* Main heading */}
       <h1>Hello React</h1>
 
-      {/* Display current counter value */}
-      <h2>Counter: {counter}</h2>
 
-      {/* onClick handles button click event */}
-      <button onClick={handleClick}>
-        Click me
-      </button>
+      {/* ==================================
+          MYBUTTON COMPONENT
+          ================================== */}
+
+      {/* Render MyButton five times.
+          Each button has independent state. */}
+
+      <MyButton />
+      <MyButton />
+      <MyButton />
+      <MyButton />
+      <MyButton />
+
+
+      {/* ==================================
+          BOOKLIST COMPONENT
+          ================================== */}
+
+      {/* Render BookList component */}
+      <BookList />
+
+
+      {/* ==================================
+          APP LEVEL COUNTER
+          CURRENTLY NOT IN USE
+          ================================== */}
+
+      {/*
+      const [counter, setCounter] = useState(10);
+
+      function handleClick() {
+        setCounter((prevCounter) => prevCounter + 1);
+      }
+
+      <h2>Counter: {counter}</h2>
+      <button onClick={handleClick}>Click me</button>
+      */}
 
     </>
   );
 }
+
+// ==========================================
+// END OF APP COMPONENT
+// ==========================================

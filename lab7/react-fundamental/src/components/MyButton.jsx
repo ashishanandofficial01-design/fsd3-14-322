@@ -1,4 +1,4 @@
-
+// Import useState Hook
 import { useState } from "react";
 
 // Create MyButton component
@@ -12,7 +12,6 @@ const MyButton = () => {
 
     // Increase counter by 1
     setCounter((prevCounter) => prevCounter + 1);
-
   };
 
   // Return JSX
