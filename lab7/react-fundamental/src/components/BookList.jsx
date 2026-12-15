@@ -1,20 +1,15 @@
-// Import Book component
 import Book from "./Book";
+import { books } from "../data.js";
 
-// Create BookList component
-export default function BookList() {
-
+function BookList() {
   return (
     <>
-      {/* Book list heading */}
-      <h2>Book List</h2>
+      <h1> Book List are : total {books.length} found</h1>
 
-      <p>Welcome to my book collection.</p>
-
-      {/* Render Book component multiple times */}
-      <Book />
-      <Book />
-      <Book />
+      {books.map((item) => (
+        <Book {...item} />
+      ))}
     </>
   );
 }
+export default BookList;

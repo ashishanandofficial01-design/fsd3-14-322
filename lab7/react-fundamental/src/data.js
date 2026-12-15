@@ -1,82 +1,72 @@
-const books = [
-    {
-      id: 1,
-      name: "Atomic Habits",
-      author: "James Clear",
-      price: 499,
-      rating: 4.8,
-      image: "https://images-na.ssl-images-amazon.com/images/I/81wgcld4wxL.jpg"
-    },
-    {
-      id: 2,
-      name: "The Psychology of Money",
-      author: "Morgan Housel",
-      price: 299,
-      rating: 4.7,
-      image: "https://images-na.ssl-images-amazon.com/images/I/81cpDaCJJCL.jpg"
-    },
-    {
-      id: 3,
-      name: "Rich Dad Poor Dad",
-      author: "Robert T. Kiyosaki",
-      price: 350,
-      rating: 4.6,
-      image: "https://images-na.ssl-images-amazon.com/images/I/81bsw6fnUiL.jpg"
-    },
-    {
-      id: 4,
-      name: "The Alchemist",
-      author: "Paulo Coelho",
-      price: 250,
-      rating: 4.5,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71aFt4+OTOL.jpg"
-    },
-    {
-      id: 5,
-      name: "Ikigai",
-      author: "Héctor García and Francesc Miralles",
-      price: 299,
-      rating: 4.4,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71tbalAHYCL.jpg"
-    },
-    {
-      id: 6,
-      name: "Deep Work",
-      author: "Cal Newport",
-      price: 399,
-      rating: 4.6,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71g2ednj0JL.jpg"
-    },
-    {
-      id: 7,
-      name: "The 5 AM Club",
-      author: "Robin Sharma",
-      price: 399,
-      rating: 4.3,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71zytzrg6lL.jpg"
-    },
-    {
-      id: 8,
-      name: "Think and Grow Rich",
-      author: "Napoleon Hill",
-      price: 199,
-      rating: 4.5,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71UypkUjStL.jpg"
-    },
-    {
-      id: 9,
-      name: "The Power of Your Subconscious Mind",
-      author: "Joseph Murphy",
-      price: 199,
-      rating: 4.4,
-      image: "https://images-na.ssl-images-amazon.com/images/I/71sBtM3Yi5L.jpg"
-    },
-    {
-      id: 10,
-      name: "Can't Hurt Me",
-      author: "David Goggins",
-      price: 450,
-      rating: 4.7,
-      image: "https://images-na.ssl-images-amazon.com/images/I/81gTRv2HXrL.jpg"
-    }
-  ];
+export const books = [
+  {
+    name: "Atomic Habits",
+    author: "James Clear",
+    price: 14.99,
+    rating: 4.8,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+  },
+  {
+    name: "The Midnight Library",
+    author: "Matt Haig",
+    price: 13.5,
+    rating: 4.3,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg",
+  },
+  {
+    name: "Project Hail Mary",
+    author: "Andy Weir",
+    price: 16.99,
+    rating: 4.9,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg",
+  },
+  {
+    name: "Dune",
+    author: "Frank Herbert",
+    price: 12.99,
+    rating: 4.7,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+  },
+  {
+    name: "The Psychology of Money",
+    author: "Morgan Housel",
+    price: 15.2,
+    rating: 4.7,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+  },
+  {
+    name: "1984",
+    author: "George Orwell",
+    price: 9.99,
+    rating: 4.7,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+  },
+  {
+    name: "The Alchemist",
+    author: "Paulo Coelho",
+    price: 11.49,
+    rating: 4.6,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+  },
+  {
+    name: "Sapiens: A Brief History of Humankind",
+    author: "Yuval Noah Harari",
+    price: 18.0,
+    rating: 4.6,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",
+  },
+  {
+    name: "Thinking, Fast and Slow",
+    author: "Daniel Kahneman",
+    price: 16.5,
+    rating: 4.5,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg",
+  },
+  {
+    name: "The Silent Patient",
+    author: "Alex Michaelides",
+    price: 12.75,
+    rating: 4.4,
+    imageUrl: "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+  },
+];
